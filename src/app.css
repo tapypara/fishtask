@@ -1,0 +1,145 @@
+@import '@fontsource/pixelify-sans/400.css';
+@import '@fontsource/pixelify-sans/500.css';
+@import '@fontsource/pixelify-sans/600.css';
+@import '@fontsource/pixelify-sans/700.css';
+
+:root {
+  --font-pixel: 'Pixelify Sans', monospace;
+  --px-bg: #dff4ff;
+  --px-panel: #f4fbff;
+  --px-panel-light: #e2f3ff;
+  --px-border: #1b3554;
+  --px-highlight: #ffffff;
+  --px-accent: #0f7cc9;
+  --px-green: #1e9e52;
+  --px-amber: #e69500;
+  --px-red: #d9384a;
+  --px-text: #142840;
+  --px-muted: #4b688a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-pixel);
+  background: transparent;
+  color: var(--px-text);
+  user-select: none;
+}
+
+/* Bright, kid-friendly cozy pixel panel */
+.px-box {
+  background: rgba(246, 252, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 3px solid var(--px-border);
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.9),
+    inset -2px -2px 0 rgba(27, 53, 84, 0.14),
+    0 5px 0 rgba(16, 34, 56, 0.25);
+  color: var(--px-text);
+}
+
+/* Translucent glass HUD variant for floating tank controls */
+.px-glass {
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(8px);
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 3px 0 rgba(10, 25, 45, 0.22);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(10, 25, 45, 0.65);
+}
+
+.px-btn {
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--px-text);
+  background: var(--px-panel);
+  border: 3px solid var(--px-border);
+  box-shadow:
+    inset 2px 2px 0 var(--px-highlight),
+    inset -2px -2px 0 #c5dff2;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: transform 0.06s ease, background 0.12s ease;
+}
+
+.px-btn:hover {
+  background: var(--px-panel-light);
+}
+
+.px-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 2px 2px 0 #c5dff2;
+}
+
+.px-btn.glass {
+  background: rgba(255, 255, 255, 0.26);
+  backdrop-filter: blur(8px);
+  border: 2px solid rgba(255, 255, 255, 0.68);
+  box-shadow: 0 3px 0 rgba(10, 25, 45, 0.22);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(10, 25, 45, 0.65);
+}
+
+.px-btn.glass:hover {
+  background: rgba(255, 255, 255, 0.42);
+}
+
+.px-btn.active,
+.px-btn.primary {
+  background: #2596eb;
+  color: #ffffff;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+  box-shadow:
+    inset 2px 2px 0 #7fd0ff,
+    inset -2px -2px 0 #1463a3;
+}
+
+.px-btn.primary:hover,
+.px-btn.active:hover {
+  background: #36a4f5;
+}
+
+.px-btn.danger {
+  background: #ef5365;
+  color: #ffffff;
+  box-shadow:
+    inset 2px 2px 0 #ff9aa6,
+    inset -2px -2px 0 #b8293a;
+}
+
+.px-input {
+  width: 100%;
+  font-family: var(--font-pixel);
+  font-size: 15px;
+  color: var(--px-text);
+  background: #ffffff;
+  border: 2px solid var(--px-border);
+  box-shadow: inset 2px 2px 0 rgba(27, 53, 84, 0.08);
+  padding: 7px 9px;
+  outline: none;
+}
+
+.px-input:focus {
+  border-color: var(--px-accent);
+  background: #f9fdff;
+}
+
+.px-error {
+  background: #ffe3e7;
+  border: 2px solid var(--px-red);
+  color: #9e1c2b;
+  padding: 7px 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
